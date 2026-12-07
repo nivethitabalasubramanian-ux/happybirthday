@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For amazing sister </title>
+<style>
+:root{--lav:#f4bfd5;--deep:#b85f88;--ink:#633d52;--cream:#fffafd;--pink:#ffe1ec}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:linear-gradient(145deg,#fff0f5,#fff8fb 55%,#fce4ef);overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:30px 18px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✦";position:absolute;color:#bca7ed;font-size:70px;opacity:.5;animation:float 5s ease-in-out infinite}
+.hero:before{top:12%;left:12%}.hero:after{right:13%;bottom:15%;animation-delay:1.5s}
+@keyframes float{50%{transform:translateY(-18px) rotate(18deg)}}
+.hero-card{max-width:720px;background:#ffffffb8;border:1px solid #fff;padding:clamp(28px,6vw,62px);border-radius:34px;box-shadow:0 20px 70px #c77d9b24;backdrop-filter:blur(8px)}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;color:#c27b9c;font:12px Arial,sans-serif}
+h1{font-size:clamp(42px,9vw,82px);line-height:1;margin:18px 0;color:#b85f88}
+.hero p{font-size:19px;line-height:1.7;max-width:540px;margin:18px auto 28px}
+.primary,.soft{padding:14px 24px;border-radius:999px;background:#cf7fa2;color:white;box-shadow:0 8px 20px #cf7fa233;transition:.2s}
+.primary:hover,.soft:hover{transform:translateY(-3px);background:#b85f88}
+main{max-width:980px;margin:auto;padding:30px 18px 90px}
+section{margin:45px 0;padding:clamp(24px,5vw,42px);background:#ffffffc2;border:1px solid white;border-radius:28px;box-shadow:0 14px 45px #c77d9b1a}
+h2{text-align:center;color:#b85f88;font-size:clamp(28px,5vw,39px);margin:0 0 12px}
+.sub{text-align:center;color:#a78394;line-height:1.6;margin:0 auto 28px;max-width:620px}
+.memories{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:17px}
+.memory{background:#fff;padding:12px 12px 18px;box-shadow:0 8px 22px #76629b1c;transform:rotate(var(--r));border-radius:8px}
+.memory {
+    width: 220px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+.memory img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.memory img{width:100%;height:190px;object-fit:cover;background:#eee6fa;border-radius:4px}
+.memory input{width:100%;margin-top:10px;font:13px Arial;color:#75658b}
+.memory small{display:block;text-align:center;margin-top:9px;color:#75658b}
+.birthday-note {
+    position: relative;
+    width: 220px;
+    min-height: 190px;
+    box-sizing: border-box;
+    padding: 30px 16px 18px;
+    background: #fff0e8;
+    border: 2px dashed #e9b6bd;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 3px 5px 12px #0002;
+    transform: rotate(-2deg);
+    font-family: Georgia, serif;
+}
+
+.birthday-note h2 {
+    color: #a85d78;
+    font-size: 19px;
+}
+
+.birthday-note p {
+    color: #72545c;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.birthday-note span {
+    color: #bd718c;
+    font-size: 13px;
+}
+
+.birthday-note .sticker {
+    display: block;
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+.blue-note {
+    background: #eaf3ff;
+    border-color: #a9c9e8;
+    transform: rotate(2deg);
+}
+
+.pink-note {
+    background: #ffe4ee;
+    transform: rotate(-1deg);
+}
+.birthday-stickers {
+    text-align: center;
+    font-size: 25px;
+    line-height: 2;
+    letter-spacing: 8px;
+    padding: 15px;
+}
+#memoryGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: center;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+#memoryGrid .memory {
+    width: 100%;
+    max-width: 260px;
+    aspect-ratio: 1 / 1;
+    justify-self: center;
+}
+
+#memoryGrid .memory img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#memoryGrid .birthday-note {
+    width: 100%;
+    max-width: 260px;
+    box-sizing: border-box;
+    justify-self: center;
+}
+.letters{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:13px}
+.letter{padding:20px 14px;background:#f6f0ff;border:1px solid #e5dafa;border-radius:18px;color:#71579c;transition:.2s}
+.letter:hover{transform:translateY(-4px);background:#ffe2ed}
+.letter span{display:block;font-size:27px;margin-bottom:9px}
+.letter-content{display:none;margin-top:18px;padding:22px;border-radius:18px;background:#fff6fa;line-height:1.8;white-space:pre-line}
+.letter-content.show{display:block;animation:appear .4s ease}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:22px 0}
+.time{min-width:90px;padding:15px 10px;background:#ffedf3;border-radius:17px;text-align:center}
+.time b{display:block;font-size:30px;color:#b85f88}.time small{font:11px Arial;letter-spacing:1px}
+.hug-area{text-align:center}.hug{font-size:68px;background:none;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{transform:scale(1.13)}}
+#hugMsg{min-height:28px;color:#b85f88}
+.reveal{display:block;margin:20px auto 0;background:#ffe8f0;color:#a9567b;padding:15px 22px;border-radius:20px}
+#secret{display:none;text-align:center;font-size:21px;line-height:1.8;padding:25px;background:#fff7ff;border-radius:18px;margin-top:18px}
+footer{text-align:center;padding:30px;color:#b1849a;font-size:14px}
+.spark{position:fixed;pointer-events:none;z-index:9;animation:fall 2.4s linear forwards;font-size:22px}
+@keyframes fall{to{transform:translateY(100vh) rotate(500deg);opacity:0}}
+.note{font:12px Arial;color:#9385a8;text-align:center;margin-top:15px}
+@media(max-width:520px){.memory img{height:160px}section{margin:28px 0}.hero-card{border-radius:25px}}
+
+/* Extra birthday magic */
+.glow-name{animation:nameGlow 2.2s ease-in-out infinite alternate;text-shadow:0 0 10px #ffb6d0,0 0 22px #ffc9dc,0 0 38px #ffe0ec}
+@keyframes nameGlow{from{text-shadow:0 0 5px #ffb6d0,0 0 12px #ffc9dc}to{text-shadow:0 0 13px #f28eb5,0 0 28px #ffc2d8,0 0 42px #fff}}
+.sky-butterfly{position:fixed;z-index:8;pointer-events:none;font-size:25px;animation:butterflyDrift 12s linear forwards;filter:drop-shadow(0 4px 7px #d88ba866)}
+@keyframes butterflyDrift{0%{transform:translate(-8vw,105vh) rotate(-12deg)}25%{transform:translate(22vw,72vh) rotate(15deg)}50%{transform:translate(48vw,50vh) rotate(-8deg)}75%{transform:translate(72vw,24vh) rotate(14deg)}100%{transform:translate(110vw,-12vh) rotate(-10deg);opacity:0}}
+.falling-star{position:fixed;z-index:8;pointer-events:none;color:#fff;font-size:20px;text-shadow:0 0 8px #e58eb2;animation:starFall 3.5s linear forwards}
+@keyframes starFall{0%{transform:translate(0,-10vh) rotate(0);opacity:0}15%{opacity:1}100%{transform:translate(-90px,110vh) rotate(220deg);opacity:0}}
+.float-heart{position:fixed;z-index:8;pointer-events:none;bottom:-35px;animation:heartRise 5s ease-in forwards}
+@keyframes heartRise{to{transform:translateY(-115vh) translateX(var(--drift)) rotate(35deg);opacity:0}}
+.envelope-wrap{text-align:center;margin:24px auto 4px}
+.envelope{position:relative;width:190px;height:125px;margin:20px auto 14px;background:#f3bfd3;border-radius:8px;cursor:pointer;box-shadow:0 10px 25px #c77d9b33;perspective:500px}
+.envelope:before{content:"";position:absolute;inset:0;background:#eaa6c1;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);border-radius:8px}
+.envelope:after{content:"";position:absolute;left:0;top:0;width:100%;height:65%;background:#ffe0eb;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s;z-index:3}
+.envelope.open:after{transform:rotateX(180deg)}
+.envelope-letter{position:absolute;left:12px;right:12px;bottom:8px;height:82px;background:#fffaff;border-radius:5px;display:grid;place-items:center;color:#b85f88;font-size:28px;transition:transform .7s;z-index:2}
+.envelope.open .envelope-letter{transform:translateY(-65px)}
+.type-line{min-height:1.5em}
+
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-card">
+  <div class="eyebrow">Breaking news: SWATHIIIII is getting older </div>
+  <h2 class="glow-name">Happy Birthday,<br> to my wonder women </h2>
+  <p><span id="typedWelcome" class="type-line"></span></p>
+  <button class="primary" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'});burst()">Open open open ♡</button>
+ </div>
+</header>
+<main>
+<section id="memories">
+ <h2>Proof That Opposites Share DNA 💀 📸</h2>
+ <p class="sub">A few spaces for our favourite moments.</p>
+<div id="memoryGrid">
+
+    <!-- LEFT: First photo -->
+    <div class="memory">
+        <img src="images/sister1.jpeg">
+    </div>
+
+    <!-- RIGHT: Birthday note -->
+    <div class="birthday-note">
+        <span class="sticker">🧸</span>
+        <h2>Happy Birthday, Akka! 🎂</h2>
+        <p>Sending you the biggest hugs from miles away!</p>
+        <span>Love you endlessly ♡</span>
+    </div>
+
+    <!-- LEFT: Second photo -->
+    <div class="memory">
+        <img src="images/sister2.jpeg">
+    </div>
+
+    <!-- RIGHT: Cute note -->
+    <div class="birthday-note blue-note">
+        <span class="sticker">🎀</span>
+        <h2>My forever person</h2>
+        <p>No matter where life takes us, you'll always be my favourite headache.</p>
+        <span>Forever your little sister ♡</span>
+    </div>
+
+    <!-- LEFT: Third photo -->
+    <div class="memory">
+        <img src="images/sister3.jpeg">
+    </div>
+
+    <!-- RIGHT: Birthday wishes -->
+    <div class="birthday-note pink-note">
+        <span class="sticker">🧁</span>
+        <h2>You deserve all the happiness!</h2>
+        <p>More laughter, adventures and beautiful memories.</p>
+        <span>Love you always 💗</span>
+    </div>
+
+</div>
+
+
+<div class="birthday-note">
+    <span class="sticker">🐻</span>
+    <h2>Virtual hugs!</h2>
+    <p>Until I can hug you in person, here's a million teddy hugs.</p>
+    <span>Muahhh! 💗</span>
+</div>
+<div class="birthday-stickers">
+    🎀 🧸 ✨ 💗 🎂 🦋
+    <br>
+    🧁 💌 🐻‍❄️ 🌷 🎈
+</div>
+
+</section>
+<section>
+ <h2>Open when… 💌</h2>
+ <p class="sub">For the days when you need a little sister-love, even from far away.</p>
+ <div class="letters">
+  <button class="letter" onclick="openLetter(0)"><span>🌧️</span>Open when you miss me</button>
+  <button class="letter" onclick="openLetter(1)"><span>🫶</span>Open when you feel low</button>
+  <button class="letter" onclick="openLetter(2)"><span>🌟</span>Open when you need a reminder</button>
+  <button class="letter" onclick="openLetter(3)"><span>🎂</span>Open I added this to fill empty space over here</button>
+ </div>
+ <div class="letter-content" id="letterContent"></div>
+</section>
+<section>
+ <h2>Your birthday wishes ✨</h2>
+ <p class="sub">A little countdown to the next birthday celebration we get to share together.</p>
+ <div class="countdown">
+  <div class="time"><b id="days">—</b><small>DAYS</small></div>
+  <div class="time"><b id="hours">—</b><small>HOURS</small></div>
+  <div class="time"><b id="mins">—</b><small>MINUTES</small></div>
+  <div class="time"><b id="secs">—</b><small>SECONDS</small></div>
+ </div>
+ <p style="text-align:center">Set the next birthday date: <input type="date" id="nextDate" style="padding:9px;border:1px solid #dfd2f3;border-radius:12px;background:white;color:#7255a8"></p>
+ <p class="note">You can change this to the next birthday date. Until then, let every day bring you something lovely.</p>
+</section>
+<section class="hug-area">
+ <h2>Sending you a long-distance hug 🤗</h2>
+ <p class="sub">Press the hug. Imagine me squeezing you really, really tight.</p>
+ <button class="hug" onclick="hug()">🧸</button>
+ <p id="hugMsg">Tap for your unlimited virtual hugs!🧸🤗💗🫂💕</p>
+</section>
+
+<section>
+ <h2>A little letter, sealed with love 💌</h2>
+ <p class="sub">nive is more excited to show you something. Tap the envelope to open it.</p>
+ <div class="envelope-wrap">
+  <div class="envelope" id="birthdayEnvelope" role="button" tabindex="0" aria-label="Open birthday envelope" onclick="openEnvelope()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openEnvelope()}">
+   <div class="envelope-letter">FROM NIVI</div>
+  </div>
+  <button class="soft" onclick="openEnvelope()">Open your letter ♡</button>
+  <p id="envelopeNote" class="sub" style="margin-top:18px;display:none">SWATHI, you are loved more than this little page can ever show. Happy birthday & The most effort I've ever put into expressing my love. So you better like it. 😂💕</p>
+ </div>
+</section>
+
+<section>
+ <h2>One last little secret… 🌙</h2>
+ <p class="sub">I saved one more message just for you. No peeking until you're ready!</p>
+ <button class="reveal" onclick="reveal()">✨ Reveal your secret message ✨</button>
+ <div id="secret">Honestly, having you as my sister is a lifetime subscription I never asked for, but somehow it's my favourite one. 😂 If I ever got to choose my sister, I'd still pick you (don't get too proud now).
+
+Thank you for being part of all my childhood memories and one of the few people who can annoy me and make me laugh at the same time.
+
+We may be miles apart, but you'll always be my person to share all the nonsense with. Life would be pretty boring without you.
+
+Love you❤️🧸</div>
+</section>
+</main>
+<footer>Made with all the love in the world, just for SWATHI❤️ by you're little sister </footer>
+<script>
+const letters=[
+"Hey. I know we can't always be in the same place, but I hope you never feel like you're alone. Whatever happens, whatever life throws at you, remember you've always got me. Whether you need someone to listen, someone to laugh with or someone to agree with you (even when you're wrong).I might not always have the perfect words, but I'll always be here, cheering for you and having your back. Distance or no distance, it's always us against the world,Love you!💕",    
+"Hey, what's bothering you? Whatever it is, don't let it get to you too much. Not every day has to go perfectly, and you don't have to have everything figured out right now. You've handled so much already, so give yourself some credit. Don't be too hard on yourself, okay? You're doing better than you think. Take your time, get back up and keep going. I believe in you, even on the days you don't believe in yourself. And remember, I'm always in your corner(hahaha I'm the ghost)",
+"Hey you! Just a few things you might need reminding of: You're doing better than you think. Stop overthinking everything (seriously).Eat on time and get some sleep. Never settle for less than you deserve.Don't forget to laugh, even at your own silly mistakes.And if life ever gets a little too much, remember I'm always here to listen. Your free therapist, unpaid life coach and permanent emotional support system. Payment accepted only through my gpay NOt phonepe idiot",
+"athula onum ila kila poturu 😂 🤣 😭 😆 🤭 😹"
+];
+function openLetter(i){let box=document.getElementById('letterContent');box.textContent=letters[i];box.classList.add('show');box.scrollIntoView({behavior:'smooth',block:'nearest'});burst()}
+function hug(){document.getElementById('hugMsg').textContent="HUG DELIVERED! 🤗💜 Squeeze your pillow for 5 seconds — that's me hugging you back!";burst()}
+function reveal(){document.getElementById('secret').style.display='block';burst();document.getElementById('secret').scrollIntoView({behavior:'smooth',block:'center'})}
+function burst(){const items=['💜','✨','💗','🌷','⭐','🧸🤎'];for(let i=0;i<24;i++){let s=document.createElement('span');s.className='spark';s.textContent=items[Math.floor(Math.random()*items.length)];s.style.left=Math.random()*100+'vw';s.style.top='-30px';s.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3300)}}
+const dateInput=document.getElementById('nextDate');let target=null;
+dateInput.addEventListener('change',()=>{target=dateInput.value?new Date(dateInput.value+'T00:00:00'):null;update()});
+function update(){if(!target){['days','hours','mins','secs'].forEach(id=>document.getElementById(id).textContent='—');return}let d=target-new Date();if(d<0)d=0;let vals=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','mins','secs'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'))}
+setInterval(update,1000);update();
+document.getElementById('photoInput').addEventListener('change',e=>{for(const file of e.target.files){const reader=new FileReader();reader.onload=ev=>{const card=document.createElement('div');card.className='memory';card.style.setProperty('--r',(Math.random()*4-2)+'deg');const img=document.createElement('img');img.src=ev.target.result;img.alt='Uploaded memory';const cap=document.createElement('small');cap.textContent=file.name.replace(/\.[^.]+$/,'');card.append(img,cap);document.getElementById('memoryGrid').append(card)};reader.readAsDataURL(file)}});
+
+// A gentle stream of floating hearts, butterflies and shooting stars.
+function makeFloatingHeart(){
+ const el=document.createElement('span');el.className='float-heart';
+ el.textContent=['💜','💗','♡','💕','🧸🤎'][Math.floor(Math.random()*4)];
+ el.style.left=Math.random()*100+'vw';el.style.fontSize=(15+Math.random()*18)+'px';
+ el.style.setProperty('--drift',(Math.random()*100-50)+'px');
+ document.body.appendChild(el);setTimeout(()=>el.remove(),5200);
+}
+function makeButterfly(){
+ const el=document.createElement('span');el.className='sky-butterfly';
+ el.textContent=['🦋','🦋','🦋'][Math.floor(Math.random()*3)];
+ el.style.animationDuration=(10+Math.random()*7)+'s';
+ document.body.appendChild(el);setTimeout(()=>el.remove(),18000);
+}
+function makeFallingStar(){
+ const el=document.createElement('span');el.className='falling-star';el.textContent='✦';
+ el.style.left=(10+Math.random()*90)+'vw';el.style.animationDuration=(2.5+Math.random()*2)+'s';
+ document.body.appendChild(el);setTimeout(()=>el.remove(),5000);
+}
+setInterval(makeFloatingHeart,1250);
+setInterval(makeButterfly,6500);
+setInterval(makeFallingStar,2400);
+
+// Typing effect for the welcome note.
+const welcomeText="Even if miles sit between us, you will always have a special place right beside my heart. I made you a little something. Come in, birthday girl ✨";
+let welcomeIndex=0;
+function typeWelcome(){
+ const target=document.getElementById('typedWelcome');
+ if(!target || welcomeIndex>=welcomeText.length)return;
+ target.textContent+=welcomeText.charAt(welcomeIndex++);
+ setTimeout(typeWelcome,34);
+}
+typeWelcome();
+
+// Envelope opening triggers a little confetti burst.
+function openEnvelope(){
+ const env=document.getElementById('birthdayEnvelope');
+ env.classList.toggle('open');
+ document.getElementById('envelopeNote').style.display='block';
+ burst();
+}
+
+</script>
+</body></html>
